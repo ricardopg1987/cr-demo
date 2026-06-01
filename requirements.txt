@@ -1,0 +1,6 @@
+flask==3.0.3
+flask-sqlalchemy==3.1.1
+pg8000==1.31.2
+google-cloud-storage==2.17.0
+cloud-sql-python-connector==1.10.0
+gunicorn==22.0.0
